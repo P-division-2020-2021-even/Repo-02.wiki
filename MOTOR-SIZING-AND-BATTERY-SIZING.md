@@ -5,7 +5,7 @@
 
 ## Relationship between Power,Speed and Torque.
 
-                      P=2*pi*N*T/60
+  ###  P=2*pi*N*T/60
 ###                      
 ###                      T=F*r=F*D/2
 ###                                      Where
