@@ -32,8 +32,12 @@
 
 ## CASING UNIT or Compartment
 
-
+[Compartment Assembly File](https://github.com/P-division-2020-2021-even/Repo-02/blob/main/locker%202.ipt)
 
 ## FINAL ASSEMBLY
 
+[Final Assembly File](https://github.com/P-division-2020-2021-even/Repo-02/blob/main/smart%20locker%20final.iam)
+
 ## FINAL ASSEMBLY ZIP FILE
+
+[Zip file of the folder containing all files together](https://github.com/P-division-2020-2021-even/Repo-02/blob/main/p_02_locker.zip)
